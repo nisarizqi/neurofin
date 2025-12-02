@@ -1,21 +1,19 @@
-<<<<<<< HEAD
-# expenses_tracker
+# Neurofin
 
-A new Flutter project.
+A personal finance management application built with Flutter.  
+This project is currently under active development.
 
-## Getting Started
+## 🚧 Development Status
 
-This project is a starting point for a Flutter application.
+Neurofin is still in progress.  
+Features and UI may change as development continues.
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠 Tech Stack
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Flutter
+- Dart
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-=======
-# neurofin
-Repository for the development of Neurofin: Expense Tracket &amp; Budget Management App
->>>>>>> 072d5a8ce231b0315e6f45a22eff2c0d79293092
+## 📌 Notes
+
+This project is not yet ready for production.  
+Additional documentation and details will be added as the app evolves.
